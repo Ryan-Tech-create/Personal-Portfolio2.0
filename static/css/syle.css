@@ -1,0 +1,27 @@
+body{
+    background-color: rgba(114, 112, 96, 0.479);
+    background-image: url("../images/Tech\ 4.jpeg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: beige;
+
+}
+h1{
+    background-color: rgb(3, 75, 51);
+    color: antiquewhite;
+}
+.intro{
+    border-width: 2px;
+    border-radius: 2%;
+    border-color: goldenrod;
+    border-style: solid;
+}
+h2{
+    background-color: rgb(7, 6, 105);
+    color: antiquewhite;
+}
+
+
+
+
+
